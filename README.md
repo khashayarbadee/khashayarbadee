@@ -1,13 +1,13 @@
 # Khashayar Badiee
 
 **Quantitative & Passive Equity — TD Asset Management** · Toronto, Canada
-MSc Financial Engineering, HEC Montréal
+MSc Finance, HEC Montréal
 
 I work on equity index portfolios: index research, portfolio construction, rebalancing
 analytics, and the tooling that supports daily portfolio management and oversight.
 
 **Interests:** index replication and tracking-error analysis · factor and risk modelling ·
-quantitative strategy backtesting · financial tooling in Python
+Passive quantitative strategies 
 
 ---
 
